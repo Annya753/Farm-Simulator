@@ -16,7 +16,7 @@ class MainMenu:
         self.quit_button = pygame.Rect(450, 400, 300, 80)
 
         # Текст
-        self.title = self.font_large.render("Фермерский Симулятор", True, (255, 255, 255))
+        self.title = self.font_large.render("Farmer Simulator", True, (255, 255, 255))
         self.start_text = self.font_medium.render("Новая игра", True, (0, 0, 0))
         self.quit_text = self.font_medium.render("Выход", True, (0, 0, 0))
 

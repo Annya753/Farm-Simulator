@@ -4,7 +4,7 @@ from plants import Plant
 class Farmer:
     def __init__(self, name, x, y):
         self.name = name
-        self.money = 1000
+        self.money = 100000
         self.animals = []
         self.plants = []
         self.x = x
